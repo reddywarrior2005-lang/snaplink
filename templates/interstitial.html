@@ -1,7 +1,15 @@
 {% extends "base.html" %}{% block title %}Continue · SnapLink{% endblock %}{% block content %}
 <section class="gate card"><div class="tag">YOU'RE ALMOST THERE</div><h1>Your link is ready.</h1><p class="muted">An advertisement may appear below. Please wait before continuing.</p>
 <div class="adbox"><div class="adlabel">ADVERTISEMENT</div>{% if ad_html %}{{ad_html|safe}}{% else %}<div class="adplaceholder"><b>Ad placement</b><span>Publisher ad code has not been configured yet.</span></div>{% endif %}</div>
-<div class="timer">Continue available in <strong id="count">{{seconds}}</strong>s</div><form method="post" action="/continue/{{code}}"><button id="continue" class="primary full" disabled>Continue to destination</button></form>
+<div style="margin:20px 0;text-align:center">
+    <p>Advertisement</p>
+    <a href="https://asiafilm.org/4/b1ae047cdd81b3f3dfbe1d8611f8d382"
+       target="_blank"
+       rel="nofollow sponsored noopener noreferrer"
+       class="primary">
+       Visit Advertisement
+    </a>
+</div><div class="timer">Continue available in <strong id="count">{{seconds}}</strong>s</div><form method="post" action="/continue/{{code}}"><button id="continue" class="primary full" disabled>Continue to destination</button></form>
 <p class="fine">SnapLink may display third-party advertising. The destination is an external website.</p></section>
 <script>(()=>{let left={{seconds|int}};const c=document.getElementById('count'),b=document.getElementById('continue');const tick=()=>{left=Math.max(0,left-1);c.textContent=left;if(left===0){b.disabled=false;b.textContent='Continue to destination →'}else setTimeout(tick,1000)};setTimeout(tick,1000)})();</script>
 {% endblock %}
