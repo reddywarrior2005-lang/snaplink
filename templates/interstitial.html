@@ -9,6 +9,24 @@
        class="primary">
        Visit Advertisement
     </a>
+    
+<!-- Adsterra 300x250 Banner -->
+<section class="card" style="margin:20px 0;text-align:center">
+    <div style="font-size:11px;margin-bottom:10px;color:#888">
+        ADVERTISEMENT
+    </div>
+    <script>
+        atOptions = {
+            'key': '308d0db4a111344d29f08d027442be96',
+            'format': 'iframe',
+            'height': 250,
+            'width': 300,
+            'params': {}
+        };
+    </script>
+    <script data-cfasync="false" src="https://bauval.org/22/308d0db4a111344d29f08d027442be96"></script>
+</section>
+
 </div><div class="timer">Continue available in <strong id="count">{{seconds}}</strong>s</div><form method="post" action="/continue/{{code}}"><button id="continue" class="primary full" disabled>Continue to destination</button></form>
 <p class="fine">SnapLink may display third-party advertising. The destination is an external website.</p></section>
 <script>(()=>{let left={{seconds|int}};const c=document.getElementById('count'),b=document.getElementById('continue');const tick=()=>{left=Math.max(0,left-1);c.textContent=left;if(left===0){b.disabled=false;b.textContent='Continue to destination →'}else setTimeout(tick,1000)};setTimeout(tick,1000)})();</script>
